@@ -1,0 +1,5 @@
+2026-12-16 16:32:00,742 INFO    MainThread:22972 [wandb_init.py:setup_run_log_directory():740] Logging user logs to c:\Dev\MLOps\Assesment\wandb\run-20261216_163200-fbyr9nes\logs\debug.log
+2026-12-16 16:32:00,742 INFO    MainThread:22972 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to c:\Dev\MLOps\Assesment\wandb\run-20261216_163200-fbyr9nes\logs\debug-internal.log
+2026-12-16 16:32:00,742 INFO    MainThread:22972 [wandb_init.py:init():784] calling init triggers
+2026-12-16 16:32:00,743 INFO    MainThread:22972 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'n_estimators': 300, 'max_depth': None, 'random_state': 42, '_wandb': {}}

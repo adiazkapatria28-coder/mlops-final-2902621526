@@ -1,0 +1,27 @@
+{
+  "os":  "Windows-10-10.0.26300-SP0",
+  "python":  "CPython 3.11.17",
+  "startedAt":  "2026-12-16T09:31:47.366692Z",
+  "program":  "c:\\Dev\\MLOps\\Assesment\\no1.ipynb",
+  "codePath":  "c:\\Dev\\MLOps\\Assesment\\no1.ipynb",
+  "codePathLocal":  "no1.ipynb",
+  "email":  "adiazkapatria28@gmail.com",
+  "root":  "c:\\Dev\\MLOps\\Assesment",
+  "host":  "LAPTOP-5H1V05RM",
+  "executable":  "c:\\Dev\\envs\\deep-learning\\python.exe",
+  "cpu_count":  6,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "510266773504",
+      "used":  "485383917568"
+    }
+  },
+  "memory":  {
+    "total":  "16542273536"
+  },
+  "cpu":  {
+    "model":  "AMD Ryzen 5 5600H with Radeon Graphics"
+  },
+  "writerId":  "01a27e31-9131-7a92-bd9e-bb97f4b7d1bd"
+}
