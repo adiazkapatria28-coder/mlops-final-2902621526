@@ -18,7 +18,7 @@ def load_data():
 def train_model(X_train, y_train):
   config = {
           'n_estimators': 50,
-          'max_depth': 10,
+          'max_depth': 20,
           'random_state': 42
           }
   model = RandomForestClassifier(**config)
